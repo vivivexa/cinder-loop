@@ -1,8 +1,8 @@
 # cinder-loop
 
-[![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/vivivexa/cinder-loop/rank.svg)](https://make.fun/c/best-racing-game-20261202-2000/leaderboard)
-[![reward](https://make.fun/badge/vivivexa/cinder-loop/reward.svg)](https://make.fun/c/best-racing-game-20261202-2000/leaderboard)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/vivivexa/cinder-loop/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/vivivexa/cinder-loop/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 **CINDER LOOP: a racing game** — top-down arcade racing where the whole circuit fits in one frame. Six racers, three laps, three biomes: a desert paperclip with a hairpin and S-chicane, a crescent lagoon sweeper, and snow switchbacks under the aurora. Brake early for the chevrons, drift with the handbrake to charge boost, thread the checkpoint gates in order, and keep the field honest — the AI brakes for corners, overtakes, and rubber-bands so the pack stays close.
 
